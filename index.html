@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Management System Demo</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <button class="menu-toggle" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+            ☰
+        </button>
+        <h1 class="logo">Clinic<span class="logo-accent">MS</span></h1>
+        <nav class="header-nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="#pricing" class="nav-link">Pricing</a>
+            <a href="#login" class="nav-link">Login</a>
+        </nav>
+    </header>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-hidden="true">
+        <button class="close-sidebar" aria-label="Close menu">✕</button>
+        <nav class="sidebar-nav">
+            <div class="sidebar-group">
+                <h2 class="group-title">Management</h2>
+                <ul class="group-list">
+                    <li><a href="#dashboard" class="sidebar-link">Dashboard</a></li>
+                    <li><a href="#patients" class="sidebar-link">Patients</a></li>
+                    <li><a href="#doctors" class="sidebar-link">Doctors</a></li>
+                    <li><a href="#schedules" class="sidebar-link">Doctor Schedules</a></li>
+                    <li><a href="#appointments" class="sidebar-link">Appointments</a></li>
+                    <li><a href="#tokens" class="sidebar-link">Tokens</a></li>
+                    <li><a href="#visits" class="sidebar-link">Visits</a></li>
+                    <li><a href="#vitals" class="sidebar-link">Vitals</a></li>
+                    <li><a href="#diagnoses" class="sidebar-link">Diagnoses</a></li>
+                    <li><a href="#prescriptions" class="sidebar-link">Prescriptions</a></li>
+                    <li><a href="#medicines" class="sidebar-link">Medicines List</a></li>
+                    <li><a href="#lab-requests" class="sidebar-link">Lab Requests</a></li>
+                    <li><a href="#documents" class="sidebar-link">Patient Documents</a></li>
+                    <li><a href="#followups" class="sidebar-link">Follow‑ups</a></li>
+                    <li><a href="#services-fees" class="sidebar-link">Services &amp; Fees</a></li>
+                    <li><a href="#invoices" class="sidebar-link">Invoices</a></li>
+                    <li><a href="#payments" class="sidebar-link">Payments</a></li>
+                    <li><a href="#expenses" class="sidebar-link">Expenses</a></li>
+                    <li><a href="#certificates" class="sidebar-link">Certificates</a></li>
+                    <li><a href="#users" class="sidebar-link">Users &amp; Roles</a></li>
+                    <li><a href="#branches" class="sidebar-link">Branches</a></li>
+                    <li><a href="#settings" class="sidebar-link">Settings</a></li>
+                    <li><a href="#notifications" class="sidebar-link">Notifications</a></li>
+                    <li><a href="#audit-log" class="sidebar-link">Audit Log</a></li>
+                    <li><a href="#contact-messages" class="sidebar-link">Contact Messages</a></li>
+                    <li><a href="#tenants" class="sidebar-link">Tenants</a></li>
+                    <li><a href="#plans" class="sidebar-link">Plans</a></li>
+                    <li><a href="#subscriptions" class="sidebar-link">Subscriptions</a></li>
+                    <li><a href="#subscription-payments" class="sidebar-link">Subscription Payments</a></li>
+                </ul>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content" tabindex="-1">
+        <!-- Dynamic pages will be injected here by app.js -->
+        <section id="home" class="page">
+            <h2>Welcome to ClinicMS</h2>
+            <p>Your all‑in‑one clinic management solution.</p>
+            <button id="dynamic-btn" class="cta-btn">Do you want to make this DYNAMIC?</button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> ClinicMS Demo. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/data.js"></script>
+    <script src="./js/app.js"></script>
+<script>
+document.querySelector('a.nav-link')?.addEventListener('click', (e) => {
+  // TODO: what should happen on click
+  console.log('click', e.currentTarget);
+});
+</script>
+</body>
+</html>
